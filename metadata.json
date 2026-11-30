@@ -1,0 +1,6 @@
+{
+  "name": "LearnSphere AI",
+  "description": "Adaptive AI-Based Learning and Problem-Solving Platform Using Learner Modeling and Personalized Learning Interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

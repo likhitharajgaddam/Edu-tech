@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+data/
+*.db
+*.sqlite3
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

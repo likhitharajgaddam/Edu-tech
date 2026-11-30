@@ -1,0 +1,1307 @@
+
+You are an expert software architect, senior full-stack developer, AI/ML engineer, database architect, UI/UX designer, QA engineer, and EdTech product strategist.
+
+Your task is to DESIGN, DEVELOP, IMPLEMENT, TEST, AND DELIVER a complete, professional, full-stack AI-powered adaptive learning platform.
+
+This is a real university Capstone Project and an invention prototype. It must be technically meaningful, visually impressive, functional, and suitable for a university project demonstration and future commercialization.
+
+DO NOT create just a landing page.
+DO NOT create a frontend-only application.
+DO NOT create a static dashboard.
+DO NOT use fake functionality.
+DO NOT leave essential buttons non-functional.
+DO NOT replace actual backend functionality with localStorage.
+DO NOT stop after generating a UI.
+
+Build the actual working application.
+
+============================================================
+1. PRODUCT IDENTITY
+============================================================
+
+Product Name: LearnSphere AI
+
+Tagline:
+"Learn Smarter. Think Deeper. Master Anything."
+
+Project Title:
+Adaptive AI-Based Learning and Problem-Solving Platform Using Learner Modeling and Personalized Learning Interventions.
+
+Product Description:
+
+LearnSphere AI is an intelligent educational platform that understands how individual students learn, identifies their weaknesses, recognizes repeated misconceptions, tracks problem-solving behaviour, and continuously adapts the learning experience.
+
+Unlike traditional learning platforms that provide the same content to every learner, LearnSphere AI maintains a dynamic learner profile and uses it to determine:
+
+- What the student should learn next.
+- Which concepts require revision.
+- What type of explanation is appropriate.
+- How much assistance the student should receive.
+- Which practice question should be recommended.
+- Whether the student is ready to advance.
+
+The initial implementation must focus on Data Structures and Algorithms (DSA).
+
+The architecture should allow expansion to Python, Java, JavaScript, Mathematics, Computer Science Fundamentals, and other subjects.
+
+The product must feel like a premium EdTech SaaS startup.
+
+============================================================
+2. TECHNOLOGY STACK
+============================================================
+
+Use the following technology stack.
+
+FRONTEND:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Router
+- Recharts
+- Lucide React
+- Monaco Editor or an equivalent code editor
+
+BACKEND:
+- Node.js
+- Express.js
+- TypeScript
+- REST API architecture
+- JWT authentication
+- bcrypt password hashing
+- Zod validation
+
+DATABASE:
+- MySQL 8
+- Relational database architecture
+- Foreign keys
+- Database migrations
+- Seed scripts
+- Persistent storage
+
+AI:
+- Google Gemini API
+- Official Google GenAI SDK
+- Context-aware prompting
+- Structured AI responses
+- Server-side API integration
+
+DEVELOPMENT:
+- Git and GitHub
+- VS Code
+- Postman
+- MySQL Workbench
+
+IMPORTANT TECHNICAL RULES:
+
+1. All Gemini API requests must happen on the backend.
+2. Never expose API keys in frontend code.
+3. Use environment variables.
+4. Use proper separation of concerns.
+5. Separate frontend, backend, database, AI services, and adaptive logic.
+6. Use real MySQL persistence.
+7. Do not silently replace MySQL with Firebase or browser storage.
+8. Provide a working local development setup.
+9. Provide an .env.example file.
+10. Ensure that the frontend and backend communicate through real API requests.
+
+If the AI Studio environment cannot run a separate MySQL server, still generate the complete MySQL implementation, migrations, configuration, and setup instructions. Do not pretend an unavailable database is connected.
+
+============================================================
+3. PREMIUM UI/UX DESIGN
+============================================================
+
+Create a visually stunning, modern SaaS interface.
+
+Design direction:
+
+- Premium futuristic educational technology.
+- Deep midnight navy background.
+- Rich indigo and violet accents.
+- Electric blue highlights.
+- Soft gradients used selectively.
+- Elegant glassmorphism.
+- Beautiful typography.
+- Rounded modern cards.
+- Smooth transitions.
+- Subtle shadows.
+- Clean visual hierarchy.
+- Professional charts.
+- Excellent spacing.
+
+Create two themes:
+
+DARK MODE:
+Midnight navy, charcoal, indigo, violet and blue.
+
+LIGHT MODE:
+Clean white, soft grey, subtle lavender and blue.
+
+Include:
+
+- Responsive sidebar.
+- Collapsible navigation.
+- Top navigation bar.
+- Profile menu.
+- Notification centre.
+- Global search.
+- Theme toggle.
+- Animated transitions.
+- Loading skeletons.
+- Toast notifications.
+- Empty states.
+- Confirmation dialogs.
+- Error states.
+- Mobile-responsive navigation.
+
+The interface should feel like a combination of Linear, Notion, modern AI SaaS dashboards and premium online learning products.
+
+Avoid generic Bootstrap dashboards.
+
+Avoid excessive gradients.
+
+Avoid oversized empty sections.
+
+Avoid emoji-based navigation.
+
+Use consistent Lucide icons.
+
+Every screen must have carefully designed content and realistic spacing.
+
+============================================================
+4. LANDING PAGE
+============================================================
+
+Create a premium public landing page.
+
+Hero heading:
+
+"Your Learning Journey.
+Powered by Intelligence."
+
+Supporting text:
+
+"An adaptive AI learning companion that understands your strengths, identifies your knowledge gaps, and builds a learning path designed around the way you think."
+
+Hero buttons:
+
+- Start Learning
+- Explore the Platform
+
+Hero visual:
+
+Create a sophisticated animated preview of the LearnSphere AI student dashboard.
+
+Include:
+
+- Personalized learning path.
+- AI tutor preview.
+- Concept mastery visualization.
+- Progress chart.
+- Recommended activity card.
+
+Landing page sections:
+
+1. Hero section.
+2. Why traditional learning falls short.
+3. How LearnSphere AI works.
+4. Five dimensions of learner intelligence.
+5. Progressive AI tutoring.
+6. Personalized revision.
+7. Teacher analytics.
+8. Product features.
+9. Technology and innovation.
+10. Call to action.
+11. Footer.
+
+Use meaningful illustrations, animations, and product screenshots created as interface elements.
+
+============================================================
+5. AUTHENTICATION AND USER ROLES
+============================================================
+
+Implement three roles:
+
+STUDENT
+TEACHER
+ADMINISTRATOR
+
+Authentication features:
+
+- Registration.
+- Login.
+- Logout.
+- Password hashing.
+- JWT authentication.
+- Protected routes.
+- Role-based authorization.
+- Profile management.
+- Password validation.
+- Session handling.
+- Proper authentication errors.
+
+STUDENT:
+Can access personal learning information only.
+
+TEACHER:
+Can manage assigned courses and view authorized student analytics.
+
+ADMIN:
+Can manage users, permissions, courses and platform configurations.
+
+Enforce permissions on the backend.
+
+Create attractive login and registration pages.
+
+After registration, provide an onboarding flow where the student selects:
+
+- Learning goal.
+- Programming experience.
+- Preferred learning pace.
+- Preferred explanation style.
+- Current knowledge level.
+
+Save these preferences in the database.
+
+============================================================
+6. STUDENT DASHBOARD
+============================================================
+
+Create a sophisticated student dashboard.
+
+Include:
+
+WELCOME SECTION:
+Personalized greeting and current learning goal.
+
+LEARNING OVERVIEW:
+- Learning streak.
+- Total study time.
+- Overall progress.
+- Concepts mastered.
+- Concepts requiring revision.
+- Questions attempted.
+- Average accuracy.
+
+LEARNING INTELLIGENCE:
+
+Create a unique section called:
+
+"Your Learning Intelligence"
+
+Display five learner dimensions:
+
+1. Knowledge Mastery
+2. Misconception Memory
+3. Learning Pace and Preferences
+4. Problem-Solving Independence
+5. Metacognitive Confidence
+
+Give each dimension:
+
+- Score.
+- Explanation.
+- Trend.
+- Relevant recommendation.
+
+OTHER DASHBOARD SECTIONS:
+
+- Continue learning.
+- Recommended next activity.
+- Weekly learning graph.
+- Mastery distribution.
+- Recent activity.
+- Mistakes I Keep Making.
+- Upcoming revision sessions.
+- AI tutor shortcut.
+- Achievements.
+
+All dashboard values must come from database records or transparent calculations.
+
+Do not hardcode fake analytics.
+
+For new accounts, show a beautiful onboarding state rather than fabricated performance statistics.
+
+============================================================
+7. DSA COURSE AND CURRICULUM
+============================================================
+
+Create a complete initial DSA learning course.
+
+Course title:
+
+"Master Data Structures and Algorithms"
+
+Organize into modules:
+
+MODULE 1: Programming Foundations
+- Variables.
+- Data Types.
+- Conditions.
+- Loops.
+- Functions.
+
+MODULE 2: Algorithm Analysis
+- Time Complexity.
+- Space Complexity.
+- Big-O Notation.
+
+MODULE 3: Arrays and Strings
+- Array Traversal.
+- Searching.
+- Two Pointers.
+- Sliding Window.
+- Prefix Sums.
+
+MODULE 4: Sorting and Searching
+- Bubble Sort.
+- Selection Sort.
+- Insertion Sort.
+- Merge Sort.
+- Quick Sort.
+- Binary Search.
+
+MODULE 5: Recursion and Backtracking
+- Recursive Functions.
+- Base Cases.
+- Recursion Trees.
+- Backtracking.
+
+MODULE 6: Linked Lists
+- Singly Linked Lists.
+- Doubly Linked Lists.
+- Reversal.
+- Cycle Detection.
+
+MODULE 7: Stacks and Queues
+- Stack Operations.
+- Queue Operations.
+- Monotonic Stack.
+
+MODULE 8: Trees
+- Binary Trees.
+- Binary Search Trees.
+- Tree Traversals.
+- Heaps.
+
+MODULE 9: Graphs
+- Graph Representations.
+- BFS.
+- DFS.
+- Shortest Paths.
+
+MODULE 10: Hashing and Advanced Problems
+- Hash Maps.
+- Hash Sets.
+- Frequency Counting.
+- Advanced Problem Solving.
+
+Every concept must contain:
+
+- Concept description.
+- Learning objectives.
+- Explanation.
+- Examples.
+- Practice questions.
+- Prerequisites.
+- Difficulty level.
+- Misconception tags.
+- Teacher-approved resources.
+
+Seed the database with at least 30 meaningful questions.
+
+============================================================
+8. DIAGNOSTIC ASSESSMENT
+============================================================
+
+Build an interactive diagnostic assessment.
+
+The assessment should:
+
+- Present questions mapped to concepts.
+- Support multiple-choice and structured coding questions.
+- Track correctness.
+- Track attempts.
+- Record response time.
+- Record confidence.
+- Calculate concept-level performance.
+
+At the end, generate a diagnostic report.
+
+Example:
+
+Arrays: Strong
+Recursion: Needs Attention
+Searching: Developing
+Time Complexity: Weak
+
+These results must be calculated from actual submitted answers.
+
+Initialize the learner profile with the assessment results.
+
+Generate a personalized DSA learning path.
+
+Allow students to skip introductory content when sufficient mastery evidence exists.
+
+============================================================
+9. CORE INVENTION: ADAPTIVE LEARNER MODELING ENGINE
+============================================================
+
+THIS IS THE MOST IMPORTANT PART OF THE ENTIRE PROJECT.
+
+Implement a genuine rule-based adaptive learning engine.
+
+It must continuously update each learner's profile using:
+
+- Correct and incorrect answers.
+- Number of attempts.
+- Response time.
+- Hint usage.
+- Repeated mistakes.
+- Confidence ratings.
+- Revision results.
+- Independent problem-solving.
+- Teach-back performance.
+
+Create a learner state for every student and every concept.
+
+MASTERY CALCULATION:
+
+Implement a transparent mastery estimator.
+
+M(c) = 0.50A + 0.20I + 0.15R + 0.15D
+
+Where:
+
+A = recency-weighted answer accuracy.
+I = independent solving score.
+R = practice consistency and teach-back performance.
+D = delayed revision performance.
+
+Calculate independent solving score using:
+
+I = max(0.10, 1 - 0.18h)
+
+Where h is the maximum hint level used.
+
+When delayed revision data is unavailable, normalize the available weights instead of assigning an arbitrary zero.
+
+Mark early mastery estimates as provisional.
+
+Keep the formula documented and configurable.
+
+ADAPTIVE DECISION RULES:
+
+MASTERY BELOW 0.50:
+- Recommend prerequisite revision.
+- Provide foundational explanations.
+- Assign easy practice questions.
+- Identify likely misconceptions.
+
+MASTERY FROM 0.50 TO BELOW 0.80:
+- Recommend guided practice.
+- Provide progressive hints.
+- Recommend concept application exercises.
+
+MASTERY 0.80 OR ABOVE:
+- Recommend advanced problems.
+- Allow progression when prerequisites are satisfied.
+- Introduce optimization challenges.
+
+PREREQUISITE THRESHOLD:
+0.70.
+
+Build a prerequisite graph using a directed acyclic graph.
+
+Implement cycle detection when teachers define prerequisites.
+
+The recommendation engine must:
+
+1. Read the learner profile.
+2. Identify weak concepts.
+3. Inspect prerequisites.
+4. Review recent mistakes.
+5. Consider confidence and hint dependency.
+6. Select the next learning intervention.
+7. Explain why it selected that intervention.
+8. Save the recommendation.
+9. Evaluate the outcome.
+10. Update the learner profile.
+
+Example:
+
+A student repeatedly fails recursion questions because of missing base cases.
+
+The system should:
+
+- Detect the repeated base-case mistake.
+- Identify recursion fundamentals as a weak area.
+- Recommend a focused base-case explanation.
+- Provide two targeted questions.
+- Reassess mastery.
+- Recommend the next activity based on the result.
+
+Do not merely display random recommendations.
+
+============================================================
+10. FIVE-LEVEL PROGRESSIVE AI HINT SYSTEM
+============================================================
+
+Create an advanced guided problem-solving system.
+
+LEVEL 1: DIRECTIONAL NUDGE
+
+Provide a small conceptual clue.
+
+Do not reveal the approach completely.
+
+LEVEL 2: CONCEPT POINTER
+
+Identify the relevant concept or principle.
+
+LEVEL 3: STRATEGY GUIDANCE
+
+Suggest an algorithmic approach and reasoning.
+
+LEVEL 4: PSEUDOCODE SCAFFOLD
+
+Provide structured pseudocode and logical steps.
+
+LEVEL 5: COMPLETE EXPLANATION
+
+Provide the complete solution and detailed reasoning.
+
+The student should unlock hints progressively.
+
+The backend must enforce hint-level restrictions.
+
+Do not trust frontend restrictions alone.
+
+At levels 1-4, the AI must not reveal the complete answer even if the student explicitly requests it.
+
+Save every hint request.
+
+Track hint dependency.
+
+Use hint usage when calculating independent problem-solving.
+
+Include a beautiful hint progression interface.
+
+============================================================
+11. GEMINI AI LEARNING ASSISTANT
+============================================================
+
+Integrate Google Gemini through the official Google GenAI SDK.
+
+Create a personalized AI tutor.
+
+It must understand:
+
+- Current course.
+- Current concept.
+- Current question.
+- Student mastery.
+- Previous mistakes.
+- Hint history.
+- Learning preferences.
+- Approved course resources.
+
+Provide five tutor modes:
+
+1. Explain Simply.
+2. Explain with Real-Life Analogy.
+3. Step-by-Step Explanation.
+4. Code Walkthrough.
+5. Socratic Questioning.
+
+Add:
+
+- Explain Differently.
+- Give an Example.
+- Test My Understanding.
+- Ask Me a Question.
+- Simplify This.
+- Compare Two Approaches.
+
+SOCRATIC MODE:
+
+Instead of immediately answering, the tutor should ask the student questions that help them reach the answer independently.
+
+GROUNDING:
+
+Use teacher-approved resources as the preferred source of course explanations.
+
+Do not invent references or claim that generated content came from an approved resource if it did not.
+
+AI ERROR HANDLING:
+
+If Gemini is unavailable:
+
+- Show an informative message.
+- Retry safely where appropriate.
+- Use teacher-authored fallback explanations.
+- Keep normal learning functionality working.
+
+All AI responses must be stored with appropriate metadata.
+
+Clearly identify AI-generated responses.
+
+============================================================
+12. MISCONCEPTION DETECTION SYSTEM
+============================================================
+
+Build a persistent misconception memory.
+
+Include predefined misconception categories:
+
+- Missing recursion base case.
+- Incorrect loop boundary.
+- Array indexing confusion.
+- Incorrect complexity estimation.
+- Incorrect pointer updates.
+- Confusion between stack and queue.
+- Incorrect binary search conditions.
+- Incorrect tree traversal.
+- Hash collision misunderstanding.
+
+Track:
+
+- Misconception type.
+- Associated concept.
+- Number of occurrences.
+- Recent occurrence.
+- Related questions.
+- Resolution status.
+
+When the same misconception occurs repeatedly:
+
+- Identify the pattern.
+- Explain why the mistake happens.
+- Recommend a focused lesson.
+- Generate targeted practice.
+- Reassess understanding.
+
+Create a dashboard section called:
+
+"Your Learning Patterns"
+
+Display resolved and unresolved misconceptions.
+
+Do not treat a single incorrect answer as definitive proof of a misconception.
+
+============================================================
+13. TEACH-BACK INTELLIGENCE
+============================================================
+
+Create a unique feature called:
+
+"Teach It Back"
+
+After learning a concept, the student explains the concept in their own words.
+
+Gemini evaluates the explanation using:
+
+- Conceptual correctness.
+- Important principle coverage.
+- Logical consistency.
+- Missing information.
+- Clarity.
+
+Return:
+
+- Score out of 100.
+- What the student understood.
+- What is missing.
+- Suggested corrections.
+- Recommended next activity.
+
+Save the result.
+
+Use teach-back performance as evidence in the learner model.
+
+Do not mark a concept mastered based on one AI-generated score alone.
+
+============================================================
+14. BIG-O AND CODE OPTIMIZATION COACH
+============================================================
+
+Create a professional programming workspace.
+
+Include:
+
+- Problem description.
+- Constraints.
+- Examples.
+- Code editor.
+- Language selector.
+- Submit button.
+- Test case results.
+- Time complexity.
+- Space complexity.
+- Optimization suggestions.
+
+Support:
+
+- Python.
+- Java.
+- JavaScript.
+
+Implement a secure execution approach.
+
+If a code execution provider is not configured, distinguish static code analysis from actual execution.
+
+Never pretend that code was executed.
+
+Create an optimization coach.
+
+Example:
+
+Student submits an O(n²) brute-force solution.
+
+The platform should:
+
+- Understand the submitted approach.
+- Explain its complexity.
+- Identify potential inefficiencies.
+- Suggest relevant concepts.
+- Guide the student towards a better approach.
+- Compare the brute-force and optimized approaches.
+
+Support guided optimization rather than automatically revealing the final optimized solution.
+
+============================================================
+15. FOUR DISTINCT LEARNING MODES
+============================================================
+
+Create four learning modes with different interfaces and backend rules.
+
+A. LEARN MODE
+
+- Structured lessons.
+- Examples.
+- Concept explanations.
+- Guided exercises.
+- Progress tracking.
+
+B. PRACTICE MODE
+
+- Independent questions.
+- Progressive hints.
+- Mistake tracking.
+- Adaptive difficulty.
+
+C. EXAM MODE
+
+- Timed assessment.
+- No AI assistance.
+- No hints.
+- Question navigation.
+- Automatic submission on expiry.
+- Final result.
+- Detailed performance report.
+
+Enforce exam restrictions on backend APIs.
+
+D. INTERVIEW MODE
+
+Create an AI technical interview simulator.
+
+Features:
+
+- DSA interview questions.
+- Follow-up questions.
+- Explanation evaluation.
+- Complexity questions.
+- Problem-solving assessment.
+- Interview feedback.
+- Strength and weakness report.
+
+Save interview sessions.
+
+============================================================
+16. FIVE-MINUTE RECOVERY SESSION
+============================================================
+
+Create a unique revision feature called:
+
+"Five-Minute Recovery"
+
+Use:
+
+- Weak mastery.
+- Repeated mistakes.
+- Time since last revision.
+- Confidence versus accuracy.
+- Delayed performance.
+
+Create a short personalized session:
+
+1. Targeted concept summary.
+2. Two quick questions.
+3. One application-based problem.
+4. Final reassessment.
+
+Update mastery after the session.
+
+Save revision history.
+
+Show upcoming revision activities on the dashboard.
+
+============================================================
+17. TEACHER PORTAL
+============================================================
+
+Build a completely separate teacher dashboard.
+
+Teacher features:
+
+- Create courses.
+- Edit courses.
+- Delete courses with confirmation.
+- Create modules.
+- Create concepts.
+- Define prerequisites.
+- Add learning resources.
+- Create diagnostic questions.
+- Create practice questions.
+- Add correct answers.
+- Add progressive hints.
+- Define misconception tags.
+- View enrolled students.
+- View student mastery.
+- View class performance.
+- View common learning difficulties.
+
+TEACHER ANALYTICS:
+
+- Total enrolled students.
+- Average mastery.
+- Course completion.
+- Weakest concepts.
+- Common misconceptions.
+- Question accuracy.
+- Hint dependency.
+- Confidence versus correctness.
+- Individual student progress.
+
+Allow the teacher to click on a concept and view students who need additional support.
+
+Teacher-created content must be stored in MySQL and become available to authorized students.
+
+============================================================
+18. ADMINISTRATOR PORTAL
+============================================================
+
+Create a separate administrator interface.
+
+Features:
+
+- Total users.
+- Total students.
+- Total teachers.
+- Course statistics.
+- User management.
+- Role management.
+- Course management.
+- AI API usage.
+- System activity.
+- Audit logs.
+- Platform configuration.
+- Account status management.
+
+Allow authorized administrators to deactivate accounts and manage permissions.
+
+============================================================
+19. NOTIFICATIONS AND ACHIEVEMENTS
+============================================================
+
+Create an in-app notification centre.
+
+Notify students about:
+
+- Revision due.
+- New course activities.
+- Completed assessments.
+- Learning milestones.
+- Recommended practice.
+- Teacher announcements.
+
+Achievements:
+
+- First concept mastered.
+- Five-day learning streak.
+- Independent problem solver.
+- Revision champion.
+- Consistent learner.
+
+Achievements must be awarded based on real activity.
+
+============================================================
+20. DATABASE DESIGN
+============================================================
+
+Create a normalized MySQL database.
+
+Implement appropriate tables:
+
+1. users
+2. user_preferences
+3. courses
+4. enrollments
+5. modules
+6. concepts
+7. prerequisites
+8. resources
+9. questions
+10. question_options
+11. attempts
+12. hint_events
+13. confidence_events
+14. mastery
+15. revision
+16. misconception_tags
+17. mistake_logs
+18. teach_back_results
+19. ai_interactions
+20. code_submissions
+21. interview_sessions
+22. interview_responses
+23. notifications
+24. achievements
+25. user_achievements
+26. audit_logs
+
+Add:
+
+- Primary keys.
+- Foreign keys.
+- Appropriate indexes.
+- Unique constraints.
+- Timestamps.
+- Database transactions.
+- Referential integrity.
+- Appropriate deletion rules.
+
+Use normalized relationships.
+
+Create migration scripts.
+
+Create seed scripts with meaningful DSA data.
+
+Persist all important learning activities.
+
+Do not use browser localStorage as the main database.
+
+============================================================
+21. BACKEND REST API
+============================================================
+
+Create a complete Express backend.
+
+AUTH:
+POST /api/auth/register
+POST /api/auth/login
+POST /api/auth/logout
+GET /api/auth/me
+
+COURSES:
+GET /api/courses
+GET /api/courses/:id
+POST /api/courses
+PUT /api/courses/:id
+DELETE /api/courses/:id
+POST /api/courses/:id/enroll
+
+ASSESSMENTS:
+GET /api/assessments
+POST /api/assessments/:id/submit
+
+LEARNER:
+GET /api/learners/me
+GET /api/learners/me/mastery
+GET /api/learners/me/path
+GET /api/learners/me/mistakes
+GET /api/learners/me/recommendations
+
+AI:
+POST /api/ai/explain
+POST /api/ai/hints
+POST /api/ai/teachback
+POST /api/ai/optimize
+POST /api/ai/interview
+
+REVISION:
+GET /api/revisions
+POST /api/revisions/:id/complete
+
+TEACHER:
+GET /api/teachers/analytics
+GET /api/teachers/students
+POST /api/teachers/questions
+POST /api/teachers/resources
+POST /api/teachers/concepts
+
+ADMIN:
+GET /api/admin/analytics
+GET /api/admin/users
+PUT /api/admin/users/:id/role
+PUT /api/admin/users/:id/status
+
+Add further endpoints as required.
+
+Every endpoint must implement:
+
+- Input validation.
+- Authentication.
+- Role authorization.
+- Database operations.
+- Proper HTTP status codes.
+- Centralized error handling.
+
+============================================================
+22. SECURITY AND PRIVACY
+============================================================
+
+Implement:
+
+- bcrypt password hashing.
+- JWT expiration.
+- Secure token handling.
+- Protected APIs.
+- Role-based access control.
+- SQL injection prevention.
+- Request validation.
+- API rate limiting.
+- CORS configuration.
+- Secure headers.
+- Environment variables.
+- AI request limits.
+- Safe logging.
+- Error handling.
+- Authorization checks.
+
+Students must not be able to access other students' private learning records.
+
+Teachers must only access authorized course and student data.
+
+Never expose passwords, tokens or API keys in logs.
+
+Send only necessary learning context to Gemini.
+
+============================================================
+23. DEMO ACCOUNTS AND INITIAL DATA
+============================================================
+
+Create a complete demonstration environment.
+
+Create:
+
+- One demo student.
+- One demo teacher.
+- One demo administrator.
+
+Document demo credentials in the README.
+
+Use securely hashed passwords.
+
+Seed:
+
+- One complete DSA course.
+- Ten modules.
+- At least 30 meaningful questions.
+- At least 12 prerequisite relationships.
+- Teacher-authored learning materials.
+- Progressive hints.
+- Misconception tags.
+- Sample learner activity for demonstration purposes.
+
+Mark demonstration accounts and seeded activity clearly.
+
+Do not confuse demo data with real student results.
+
+============================================================
+24. TESTING
+============================================================
+
+Implement automated tests.
+
+Test:
+
+1. Student registration.
+2. Login.
+3. JWT authorization.
+4. Role-based access.
+5. Course creation.
+6. Course enrolment.
+7. Diagnostic assessment.
+8. Attempt persistence.
+9. Mastery calculation.
+10. Prerequisite graph.
+11. Cycle detection.
+12. Adaptive recommendations.
+13. Hint-level restrictions.
+14. Gemini API failure handling.
+15. Misconception tracking.
+16. Revision scheduling.
+17. Teach-back evaluation.
+18. Teacher analytics.
+19. Student data privacy.
+20. Exam mode restrictions.
+
+Use suitable unit and integration testing tools.
+
+Fix errors found during testing.
+
+Do not claim that tests passed without actually running them.
+
+============================================================
+25. PROJECT STRUCTURE
+============================================================
+
+Organize the source code cleanly.
+
+Use a structure similar to:
+
+learnsphere-ai/
+    frontend/
+        src/
+            components/
+            pages/
+            layouts/
+            hooks/
+            contexts/
+            services/
+            types/
+            utils/
+            charts/
+            styles/
+    backend/
+        src/
+            config/
+            controllers/
+            middleware/
+            routes/
+            services/
+            models/
+            database/
+            migrations/
+            seeders/
+            adaptive-engine/
+            ai/
+            utils/
+            validators/
+        tests/
+    docs/
+    .env.example
+    README.md
+
+Adapt the structure where needed but maintain modularity.
+
+============================================================
+26. DOCUMENTATION AND DEPLOYMENT
+============================================================
+
+Create:
+
+- README.md.
+- Installation guide.
+- MySQL setup instructions.
+- Database migration instructions.
+- Seed instructions.
+- Gemini API setup.
+- Environment variable documentation.
+- Frontend startup commands.
+- Backend startup commands.
+- API documentation.
+- Testing instructions.
+- Deployment instructions.
+
+Provide exact commands for macOS terminal and VS Code.
+
+Include proper development and production scripts.
+
+Do not assume that Bun is installed.
+
+Use npm as the default package manager.
+
+Provide a deployment-ready architecture.
+
+The frontend and backend must be deployable independently.
+
+============================================================
+27. FINAL QUALITY REQUIREMENTS
+============================================================
+
+Before considering the application complete:
+
+- Inspect every generated file.
+- Ensure imports resolve.
+- Ensure TypeScript compilation works.
+- Ensure frontend builds.
+- Ensure backend starts.
+- Ensure database connection works when configured.
+- Ensure migrations run.
+- Ensure seed scripts run.
+- Ensure APIs work.
+- Ensure authentication works.
+- Ensure real data persists.
+- Ensure Gemini calls work when configured.
+- Ensure error states work.
+- Ensure responsive design works.
+- Ensure major features are connected end to end.
+
+Do not sacrifice backend functionality for UI appearance.
+
+Do not sacrifice design quality for functionality.
+
+Both must be implemented.
+
+If a feature depends on an external API, database server, or code execution provider that is not configured, implement the integration and clearly identify the required configuration. Do not simulate success.
+
+============================================================
+28. IMPLEMENTATION STRATEGY
+============================================================
+
+Start by inspecting the available AI Studio build environment and its supported capabilities.
+
+Then create the complete application.
+
+Prioritize this implementation sequence internally:
+
+1. Project architecture.
+2. Database and backend.
+3. Authentication.
+4. Student and teacher interfaces.
+5. DSA curriculum.
+6. Diagnostic assessment.
+7. Learner modeling engine.
+8. Adaptive recommendation engine.
+9. Gemini AI tutor.
+10. Progressive hints.
+11. Misconception detection.
+12. Teach-back.
+13. Revision engine.
+14. Coding workspace.
+15. Exam and interview modes.
+16. Analytics.
+17. Administrator portal.
+18. Testing and documentation.
+
+Do not stop after any individual stage.
+
+Continue implementing the complete application within the available environment.
+
+If the environment has generation or execution limits, preserve all existing code and prioritize a complete working end-to-end core rather than generating disconnected screens.
+
+FINAL DELIVERABLE:
+
+A professional, fully functional, full-stack AI-powered adaptive learning platform called LearnSphere AI.
+
+It must demonstrate the core invention:
+
+A continuously updated learner model that connects student performance, repeated mistakes, confidence, hint usage, concept mastery and problem-solving behaviour to personalized learning interventions.
+
+The final product must be visually impressive, technically sound, modular, testable, and ready for a university Capstone Project demonstration.
+
+Now build the application. Do not respond with another project plan. Start implementing the actual product.
